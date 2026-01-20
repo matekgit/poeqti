@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elite Restaurant</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav container">
+    <div class="logo">Elite</div>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Specials</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#reservation">Reservation</a></li>
+      <li><a href="#contact">Location</a></li>
+    </ul>
+
+        <div class="burger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+    <section id="home" class="hero">
+    <div class="container hero-content">
+      <h1>Enjoy Our Delicious Food</h1>
+      <p>Fine dining experience with premium ingredients</p>
+      
+      <a href="#menu_categories" class="btn-primary">Explore Menu</a>
+
+    </div>
+  </section>
+
+    <section id="about" class="about container">
+    <article class="about-text">
+      <h2>Welcome to Elite Restaurant</h2>
+      <p>
+        Elite Restaurant offers a unique dining experience combining
+        traditional flavors with modern cuisine.
+      </p>
+    </article>
+
+    <div class="about-image">
+      <img src="assets/images/about.jpg" alt="Restaurant interior">
+    </div>
+  </section>
+
+      <section class="features container">
+    <div class="feature">
+      <h3>Fresh Ingredients</h3>
+      <p>Only the best quality products</p>
+    </div>
+
+    <div class="feature">
+      <h3>Skilled Chefs</h3>
+      <p>Experienced culinary professionals</p>
+    </div>
+
+    <div class="feature">
+      <h3>Cozy Atmosphere</h3>
+      <p>Perfect place for every occasion</p>
+    </div>
+  </section>
+
+    <section id="menu" class="menu">
+    <div class="container">
+      <h2>Popular Dishes</h2>
+
+      <div class="menu-list" id="menu-list">
+              </div>
+    </div>
+  </section>
+
+
+
+<div id="menu_categories"class="menu-categories">
+        
+        <div class="menu-column">
+          
+          <h3 class="menu-category-title">Starters</h3>
+          
+          <div class="menu-item">
+            <div class="item-header">
+              <span class="item-name">Garlic Butter Prawns</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$16</span>
+            </div>
+            <p class="item-desc">Served with toasted sourdough and fresh herbs.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <span class="item-name">Calamari Rings</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$14</span>
+            </div>
+            <p class="item-desc">Crispy fried squid with house-made tartar sauce.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <span class="item-name">Fresh Oysters (6pcs)</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$22</span>
+            </div>
+            <p class="item-desc">Served on ice with lemon and mignonette sauce.</p>
+          </div>
+          
+          <div class="menu-item">
+            <div class="item-header">
+              <span class="item-name">Tuna Tartare</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$18</span>
+            </div>
+            <p class="item-desc">Avocado, soy glaze, and sesame crisps.</p>
+          </div>
+
+          <h3 class="menu-category-title">Main Courses</h3>
+          
+          <div class="menu-item">
+            <div class="item-header">
+              <span class="item-name">Grilled Salmon</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$28</span>
+            </div>
+            <p class="item-desc">Atlantic salmon with asparagus and lemon butter.</p>
+          </div>
+          
+          <div class="menu-item">
+            <div class="item-header">
+              <span class="item-name">Lobster Thermidor</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$45</span>
+            </div>
+            <p class="item-desc">Whole lobster with creamy white wine sauce.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <span class="item-name">Ribeye Steak (10oz)</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$38</span>
+            </div>
+            <p class="item-desc">Prime beef served with truffle mash and peppercorn sauce.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <span class="item-name">Wild Mushroom Risotto</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$24</span>
+            </div>
+            <p class="item-desc">Vegetarian option with parmesan and truffle oil.</p>
+          </div>
+        </div>
+
+        <div class="menu-column">
+          
+          <h3 class="menu-category-title">Desserts</h3>
+          
+          <div class="menu-item">
+            <div class="item-header">
+              <span class="item-name">Chocolate Lava Cake</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$12</span>
+            </div>
+            <p class="item-desc">Warm chocolate cake with vanilla bean ice cream.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <span class="item-name">Lemon Tart</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$10</span>
+            </div>
+            <p class="item-desc">Zesty lemon curd on a buttery pastry crust.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <span class="item-name">Tiramisu</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$11</span>
+            </div>
+            <p class="item-desc">Classic Italian dessert with coffee and mascarpone.</p>
+          </div>
+
+          <h3 class="menu-category-title">Wine & Cocktails</h3>
+          
+          <div class="menu-item">
+            <div class="item-header">
+              <span class="item-name">House White Wine</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$9</span>
+            </div>
+            <p class="item-desc">Sauvignon Blanc (Glass).</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <span class="item-name">Cabernet Sauvignon</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$11</span>
+            </div>
+            <p class="item-desc">Full-bodied Red (Glass).</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <span class="item-name">Classic Mojito</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$13</span>
+            </div>
+            <p class="item-desc">White rum, sugar, lime juice, soda water, and mint.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <span class="item-name">Espresso Martini</span>
+              <span class="item-dots"></span>
+              <span class="item-price">$15</span>
+            </div>
+            <p class="item-desc">Vodka, coffee liqueur, and fresh espresso.</p>
+          </div>
+        </div>
+
+      </div>
+
+
+
+  <section id="testimonials" class="testimonials">
+    <div class="container">
+      <h2>What Our Customers Say</h2>
+      
+      <div class="testimonial-grid">
+        <div class="testi-card">
+          <p class="stars">⭐⭐⭐⭐⭐</p>
+          <p class="review-text">"The seafood platter was absolutely fresh and delicious. Best dining experience in the city!"</p>
+          <h4>- Sarah Johnson</h4>
+        </div>
+
+        <div class="testi-card">
+          <p class="stars">⭐⭐⭐⭐⭐</p>
+          <p class="review-text">"Amazing atmosphere and very professional staff. The Chef's Special is a must-try."</p>
+          <h4>- Michael Chen</h4>
+        </div>
+
+        <div class="testi-card">
+          <p class="stars">⭐⭐⭐⭐⭐</p>
+          <p class="review-text">"I booked a table for my anniversary and they made it so special. Highly recommended!"</p>
+          <h4>- Emily & Jack</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="reservation" class="reservation">
+
+
+
+    <section id="reservation" class="reservation">
+    <div class="container">
+      <h2>Make a Reservation</h2>
+
+      <form id="reservation-form" novalidate>
+        <input type="text" id="name" placeholder="Full Name" />
+        <input type="email" id="email" placeholder="Email Address" />
+
+        <div class="form-group">
+            <label for="res-date">Date</label>
+            <input type="date" id="res-date" required style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 5px;">
+          </div>
+
+          <div class="form-group" style="display: flex; gap: 15px;">
+            <div style="flex: 1;">
+              <label for="res-time">Time</label>
+              <input type="time" id="res-time" required style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 5px;">
+            </div>
+            <div style="flex: 1;">
+              <label for="res-guests">Guests</label>
+              <input type="number" id="res-guests" min="1" max="10" value="2" required style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 5px;">
+            </div>
+          </div>
+
+        <div class="password-wrapper">
+          <input type="password" id="password" placeholder="Password" />
+          <span id="togglePassword">Show</span>
+        </div>
+
+        <button type="submit" class="btn-primary">Submit</button>
+        <p class="form-error" id="form-error"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="contact" class="location container">
+    <div class="location-content">
+      
+      <div class="location-text">
+        <h2>Visit Us</h2>
+        <p>Come experience the best seafood in town. We are located in the heart of the city.</p>
+        
+        <div class="hours-list">
+          <h3>Opening Hours</h3>
+          <ul>
+            <li><span>Mon - Fri:</span> 11:00 AM - 10:00 PM</li>
+            <li><span>Saturday:</span> 10:00 AM - 11:00 PM</li>
+            <li><span>Sunday:</span> 10:00 AM - 9:00 PM</li>
+          </ul>
+        </div>
+
+        <div class="contact-direct">
+          <p><strong>📞 Phone:</strong> +123 456 789</p>
+          <p><strong>📧 Email:</strong> info@eliterestaurant.com</p>
+        </div>
+      </div>
+
+      <div class="location-map">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d804684.6003787!2d40.74311848604603!3d38.01680322965639!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x400b47374b766f4f%3A0x9924bedeb2ee9694!2sBatman%2C%20T%C3%BCrkiye!5e0!3m2!1sen!2sge!4v1768933045730!5m2!1sen!2sge" 
+          width="100%" 
+          height="100%" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy">
+        </iframe>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+
+
+
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Elite Restaurant. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="cookie-banner" id="cookie-banner">
+  <p>This website uses cookies to improve user experience.</p>
+  <button id="accept-cookies">Accept</button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
